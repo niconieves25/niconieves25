@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="230" viewBox="0 0 1040 230" role="img" aria-label="Dark navy banner with a white NN monogram and subtle blue chart lines">
+<defs><linearGradient id="navy" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0c1b38"/><stop offset="1" stop-color="#152f60"/></linearGradient><pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#729df4" stroke-opacity=".17"/></pattern></defs>
+<rect x="1" y="1" width="1038" height="228" rx="22" fill="url(#navy)"/>
+<rect x="478" y="21" width="527" height="188" rx="12" fill="url(#grid)"/>
+<path d="M500 174L577 156L652 163L733 117L799 130L887 77L979 65" stroke="#86acff" stroke-width="2" fill="none" opacity=".8"/>
+<path d="M500 191L577 183L652 188L733 163L799 165L887 142L979 116" stroke="#86acff" stroke-width="2" fill="none" opacity=".32"/>
+<g fill="#bed2ff"><circle cx="733" cy="117" r="4"/><circle cx="887" cy="77" r="4"/><circle cx="979" cy="65" r="5"/></g>
+<g stroke="#f7fbff" stroke-width="8" fill="none" stroke-linejoin="round"><path d="M61 132V72l52 60V72"/><path d="M128 132V72l52 60V72"/></g>
+<path d="M64 159H183" stroke="#729dff" stroke-width="3"/>
+<text x="206" y="105" fill="#f7fbff" font-family="system-ui, sans-serif" font-size="32" font-weight="650">Nico Nieves</text>
+<text x="207" y="135" fill="#b6caff" font-family="system-ui, sans-serif" font-size="15">Analytics &amp; side projects</text>
+</svg>
