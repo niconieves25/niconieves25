@@ -2,7 +2,7 @@
 
 # Hi, I’m Nico
 
-I study Economics at UT Austin. I’m usually the person asking, “Can we automate this?” At UT, I wrote a Python script that turned a recurring 10-minute Qualtrics cleanup into one click. I’ve also worked on marketing analytics at a startup and sales dashboards in fintech.
+I’m an Economics student at UT Austin with experience in data analysis, reporting automation, and dashboard development. For UT’s statewide education reporting, I built a Python script that reduced a recurring 10-minute Qualtrics cleanup to one click. I’ve also analyzed user engagement at happyhopper and built sales dashboards in fintech.
 
 ## Things I’ve built
 
