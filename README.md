@@ -12,7 +12,7 @@ Economics student at UT Austin, working across data and education.
 ## Web development
 
 <p>
-  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/site-honda-accord.svg" width="840" alt="Honda Accord 1993 Explorer: screenshot of the interactive 3D car website"></a>
+  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/site-honda-wireframe.svg" width="840" alt="Honda Accord 1993 Explorer: wireframe drawing from the interactive car website"></a>
 </p>
 
 <p>
