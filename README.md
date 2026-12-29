@@ -5,12 +5,12 @@
 Economics student at UT Austin, working across data and education.
 
 <p>
-  <img src="./assets/areas.svg?v=blue-sweep" width="418" alt="Areas of expertise: data analytics, reporting automation, dashboards and BI, program evaluation, sales analytics, web development">
-  <img src="./assets/tools.svg?v=blue-sweep" width="418" alt="Tools: Python, R, SQL, Power BI, Tableau, Excel">
+  <img src="./assets/areas-blue-sweep.svg" width="418" alt="Areas of expertise: data analytics, reporting automation, dashboards and BI, program evaluation, sales analytics, web development">
+  <img src="./assets/tools-blue-sweep.svg" width="418" alt="Tools: Python, R, SQL, Power BI, Tableau, Excel">
 </p>
 
 <p>
-  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/engine.webp?v=blue-sweep" width="840" alt="Honda Accord 1993 Explorer: an interactive 3D engine that spins, comes apart and goes back together. Open the demo."></a>
+  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/engine-blue-sweep.webp" width="840" alt="Honda Accord 1993 Explorer: an interactive 3D engine that spins, comes apart and goes back together. Open the demo."></a>
 </p>
 
 <p>
