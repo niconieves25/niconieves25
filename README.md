@@ -5,17 +5,17 @@
 Economics student at UT Austin, working across data and education.
 
 <p>
-  <img src="./assets/areas.svg" width="418" alt="Areas of expertise: data analytics, reporting automation, dashboards and BI, program evaluation, sales analytics, web development">
-  <img src="./assets/tools.svg" width="418" alt="Tools: Python, R, SQL, Power BI, Tableau, Excel">
+  <img src="./assets/areas.svg?v=night-sky" width="418" alt="Areas of expertise: data analytics, reporting automation, dashboards and BI, program evaluation, sales analytics, web development">
+  <img src="./assets/tools.svg?v=night-sky" width="418" alt="Tools: Python, R, SQL, Power BI, Tableau, Excel">
 </p>
 
 <p>
-  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/engine.webp" width="840" alt="Honda Accord 1993 Explorer: an interactive 3D engine that spins, comes apart and goes back together. Open the demo."></a>
+  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/engine.webp?v=night-sky" width="840" alt="Honda Accord 1993 Explorer: an interactive 3D engine that spins, comes apart and goes back together. Open the demo."></a>
 </p>
 
 <p>
-  <a href="https://juanesdorado.com"><img src="./assets/site-dorado.svg" width="418" alt="Juan Esteban Dorado: interactive architecture portfolio"></a>
-  <a href="https://smtforwarding.com"><img src="./assets/site-smt.svg" width="418" alt="SMT Forwarding: landing page for a logistics carrier"></a>
+  <a href="https://juanesdorado.com"><img src="./assets/site-dorado.svg?v=original" width="418" alt="Juan Esteban Dorado: interactive architecture portfolio"></a>
+  <a href="https://smtforwarding.com"><img src="./assets/site-smt.svg?v=original" width="418" alt="SMT Forwarding: landing page for a logistics carrier"></a>
 </p>
 
 <p>
