@@ -1208,10 +1208,6 @@
         <rect x="-230" y="0" width="230" height="318" transform="skewX(-11)" fill="url(#sheen)"/>
       </g>
     </g>
-    <g fill="none" stroke="#679be2" stroke-width="1.5" opacity=".64" aria-hidden="true">
-      <path d="M25 51V28H57 M1383 28H1415V51 M25 267V290H57 M1383 290H1415V267"/>
-      <path d="M63 28H73 M1367 28H1377 M63 290H73 M1367 290H1377" opacity=".56"/>
-    </g>
   </g>
   <rect x="1.25" y="1.25" width="1437.5" height="315.5" rx="22.25" fill="none" stroke="#2d3540" stroke-width="2.5"/>
 </svg>

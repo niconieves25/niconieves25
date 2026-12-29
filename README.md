@@ -1,4 +1,4 @@
-<img src="./assets/banner-dark.svg" alt="Nicolas Nieves" width="100%">
+<img src="./assets/banner-nicolas.svg" alt="Nicolas Nieves" width="100%">
 
 # Hi, I'm Nicolás
 
