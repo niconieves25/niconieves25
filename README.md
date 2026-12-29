@@ -1,20 +1,23 @@
 ![Nico Nieves | Analytics and side projects](./assets/profile-banner.svg)
 
-# Hi, I’m Nico
+# Hi, I'm Nico
 
-I’m an Economics student at UT Austin with experience in data analysis, reporting automation, and dashboard development. For UT’s statewide education reporting, I built a Python script that reduced a recurring 10-minute Qualtrics cleanup to one click. I’ve also analyzed user engagement at happyhopper and built sales dashboards in fintech.
+Economics student at UT Austin, working across data, education and the web.
 
-## Things I’ve built
+## Areas of expertise
 
-| Project | What it does |
-| :--- | :--- |
-| [**The Morning**](https://github.com/niconieves25/daily-morning-brief) | A daily brief prototype with an interactive puzzle and an Expo app. The public repo uses sample data so anyone can explore it. |
-| [**Honda F22A6 Engine**](https://github.com/niconieves25/honda-accord-3d-engine) | An interactive 3D render of a turbocharged Accord engine. [Open the demo](https://honda-accord-1993.vercel.app/). |
+Data analytics · Reporting automation · Dashboards and BI · Program evaluation · Sales analytics · Web development
 
-## What I’m working on
+## Tools
 
-I’m building out The Morning and looking for data or business analytics roles where I can make recurring reporting easier and help teams answer better questions.
+Python · R · SQL · Power BI · Tableau · Excel
 
-**Tools I use:** Python · pandas · SQL · Power BI · Excel
+## Projects
+
+- [**Honda Accord 1993 Explorer**](https://github.com/niconieves25/honda-accord-3d-engine): an interactive 3D model of a 1993 Accord. [Demo](https://honda-accord-1993.vercel.app/)
+- **Web Development**
+  - [jniconieves.me](https://www.jniconieves.me/): my personal website
+  - [Juan Esteban Dorado](https://juanesdorado.com): interactive architecture portfolio
+  - [SMT Forwarding](https://smtforwarding.com): landing page for a logistics carrier
 
 [Portfolio](https://www.jniconieves.me/) · [LinkedIn](https://www.linkedin.com/in/juannicolasnieves25/)
