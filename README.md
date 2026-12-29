@@ -9,14 +9,18 @@ Economics student at UT Austin, working across data and education.
   <img src="./assets/tools-orbit.svg" width="418" alt="Tools: Python, R, SQL, Power BI, Tableau, Excel">
 </p>
 
+## Web development
+
 <p>
-  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/engine-orbit.webp" width="840" alt="Honda Accord 1993 Explorer: an interactive 3D engine that spins, comes apart and goes back together. Open the demo."></a>
+  <a href="https://honda-accord-1993.vercel.app/"><img src="./assets/site-honda-accord.svg" width="840" alt="Honda Accord 1993 Explorer: screenshot of the interactive 3D car website"></a>
 </p>
 
 <p>
   <a href="https://juanesdorado.com"><img src="./assets/site-dorado.svg?v=original" width="418" alt="Juan Esteban Dorado: interactive architecture portfolio"></a>
   <a href="https://smtforwarding.com"><img src="./assets/site-smt.svg?v=original" width="418" alt="SMT Forwarding: landing page for a logistics carrier"></a>
 </p>
+
+## Links
 
 <p>
   <a href="https://www.jniconieves.me/"><img src="./assets/link-website.svg" width="418" alt="jniconieves.me: my personal website"></a>
